@@ -1,5 +1,5 @@
 # Module DAB : Développement d'application back end
-**Formation :** Développeur Web Back End (X77) — IFAPME / SFPME  
+**Formation :** Développeur Web Back End (X77) — IFAPME  
 **Volume horaire :** 56 heures (2e année — Spécialisation)  
 **Évaluation :** 120 points au total (**50 pts** d'évaluation journalière + **70 pts** d'examen final)
 
