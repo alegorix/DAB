@@ -1,4 +1,4 @@
-package be.ifapme.dab;
+package be.ifapme.dab.tp2_springboot;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
