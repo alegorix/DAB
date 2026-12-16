@@ -1,4 +1,4 @@
-# Corrigés & Code Pas-à-Pas : TP de la Séance 3
+# Correctif séance 3
 
 **Module :** DAB — Développement d'application back end
 
